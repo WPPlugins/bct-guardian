@@ -1,0 +1,18 @@
+.bct-account-verified-premium {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #eef7ff;
+    border: 1px solid #2b7cff;
+    padding: 14px 20px;
+    border-radius: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2b7cff;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+.bct-v-shield {
+    font-size: 20px;
+}

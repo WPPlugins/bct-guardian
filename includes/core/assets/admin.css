@@ -1,0 +1,234 @@
+/* ============================================================
+   BCT Guardian – Layout Admin
+   ============================================================ */
+
+.bct-box {
+    background: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #0073aa;
+    border-radius: 10px;
+}
+
+.bct-btn-danger {
+    background: #dc3232 !important;
+    border-color: #dc3232 !important;
+    color: #fff !important;
+}
+
+.bct-btn-safe {
+    background: #46b450 !important;
+    border-color: #46b450 !important;
+    color: #fff !important;
+}
+
+.bct-lists-wrapper {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.bct-list-box {
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    background: #f9f9f9;
+}
+
+.bct-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.bct-list-counter {
+    font-size: 12px;
+    color: #666;
+}
+
+.bct-tabs {
+    margin-top: 20px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.bct-tab-btn {
+    background: #f0f0f0;
+    border: 1px solid #d0d0d0;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #333;
+    transition: 0.2s;
+    text-decoration: none;
+}
+
+.bct-tab-btn:hover {
+    background: #e6e6e6;
+}
+
+.bct-tab-btn.valid {
+    background: #ffffff;
+    border-color: #007cba;
+    color: #007cba;
+    box-shadow: 0 0 0 1px #007cba inset;
+}
+
+/* ================================
+   SETTINGS GRID & CARDS
+================================ */
+.bct-settings-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    max-width: 1100px;
+    margin-top: 20px;
+}
+
+.bct-settings-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #0073aa;
+    box-shadow: 0 0 10px rgba(0, 115, 170, 0.12);
+    transition: all .25s ease;
+}
+
+.bct-settings-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+}
+
+.bct-settings-card h3 {
+    margin: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #2271b1;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2933;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bct-settings-card p {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.bct-icon {
+    width: 18px;
+    height: 18px;
+    fill: #2271b1;
+}
+
+.bct-settings-card input[type="text"],
+.bct-settings-card select {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ================================
+   TOGGLE SWITCH
+================================ */
+.bct-toggle {
+    position: relative;
+    width: 52px;
+    height: 28px;
+    display: inline-block;
+}
+
+.bct-toggle input {
+    display: none;
+}
+
+.bct-toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    border-radius: 34px;
+    transition: .4s;
+}
+
+.bct-toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: .4s;
+}
+
+.bct-toggle input:checked + .bct-toggle-slider {
+    background-color: #2271b1;
+}
+
+.bct-toggle input:checked + .bct-toggle-slider:before {
+    transform: translateX(24px);
+}
+
+/* ================================
+   BOTTONI & NAV BAR IMPOSTAZIONI
+================================ */
+.bct-settings-page .bct-btn {
+    background: #2271b1;
+    color: #fff !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: 12px;
+}
+
+.bct-settings-page .bct-btn:hover {
+    background: #1a5a8a;
+}
+
+.bct-settings-page .bct-nav-bar {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0 25px 0;
+}
+
+.bct-settings-page .bct-nav-btn {
+    background: #f0f0f0;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: 1px solid #d0d0d0;
+    font-weight: 600;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.bct-settings-page .bct-nav-btn:hover {
+    background: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+}
+
+.bct-settings-page .bct-active-btn {
+    background: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+}
